@@ -1,6 +1,6 @@
 # Black Hole Simulator
 
-A DirectX 11-based black hole simulator with realistic gravitational physics, featuring planets, a sun, and interactive camera controls.
+A gL black hole simulator with realistic gravitational physics, featuring planets, a sun, and interactive camera controls.
 
 ## Features
 
