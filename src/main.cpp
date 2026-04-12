@@ -1,17 +1,18 @@
 #include <GL/glew.h>
 #include <GLFW/glfw3.h>
-#include "Renderer.h"
+#include "Renderer/Renderer.h"
 #include "Camera/Camera.h"
-#include "Physics.h"
+#include "Physics/Physics.h"
 #include "BlackHole/BlackHole.h"
-#include "Planet.h"
-#include "Sun.h"
-#include "Starfield.h"
+#include "Planets/Planet.h"
+#include "Sun/Sun.h"
+#include "Starfield/Starfield.h"
 #include <chrono>
 #include <cstdio>
 #include "imgui.h"
 #include "imgui_impl_glfw.h"
 #include "imgui_impl_opengl3.h"
+
 
 
 // Global variables
@@ -278,22 +279,6 @@ int main()
             ImGui::Render();
             ImGui_ImplOpenGL3_RenderDrawData(ImGui::GetDrawData());
             
-            // Display menu info in debug output
-            if (g_menuVisible)
-            {
-                static int frameCount = 0;
-                if (frameCount++ % 60 == 0)  // Print every 60 frames
-                {
-                    printf("=== MENU (Press H/INSERT to toggle) ===\n");
-                    printf("1: Black Hole Radius: %.2f\n", g_blackHole->GetRadius());
-                    printf("2: Black Hole Mass: %.0f\n", g_blackHole->GetMass());
-                    printf("3: Planet Radius: %.2f\n", g_planet->GetRadius());
-                    printf("4: Planet Mass: %.0f\n", g_planet->GetMass());
-                    printf("5: Sun Radius: %.2f\n", g_sun->GetRadius());
-                    printf("6: Sun Intensity: %.2f\n", g_sun->GetIntensity());
-                    printf("7: Physics Time Scale: %.2f\n", g_physics->GetTimeScale());
-                }
-            }
         }
         
         // Cleanup

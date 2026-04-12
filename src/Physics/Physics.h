@@ -1,7 +1,7 @@
 #pragma once
 #include <glm/glm.hpp>
-#include "Planet.h"
-#include "Sun.h"
+#include "Planets/Planet.h"
+#include "Sun/Sun.h"
 #include <BlackHole/BlackHole.h>
 
 class Physics

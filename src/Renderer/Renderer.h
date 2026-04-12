@@ -8,9 +8,9 @@
 #include <vector>
 #include "Camera/Camera.h"
 #include <BlackHole/BlackHole.h>
-#include "Planet.h"
-#include "Sun.h"
-#include "Starfield.h"
+#include "Planets/Planet.h"
+#include "Sun/Sun.h"
+#include "Starfield/Starfield.h"
 
 class Renderer
 {
